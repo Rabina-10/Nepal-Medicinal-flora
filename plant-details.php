@@ -1,4 +1,3 @@
-
 <?php
 require_once "config/db.php";
 
@@ -136,7 +135,7 @@ function showValue($value) {
 <!-- Plant Details -->
 <div class="container py-5">
 
-    <a href="plants.php" class="btn btn-outline-success mb-4">
+    <a href="plants.php?search=<?php echo urlencode($_GET['search'] ?? ''); ?>" class="btn btn-outline-success mb-4">
         ← Back to Plant Database
     </a>
 

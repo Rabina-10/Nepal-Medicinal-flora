@@ -309,7 +309,7 @@ $totalPlants = $result->num_rows;
                             </p>
 
                             <a
-                                    href="plant-details.php?id=<?php echo (int) $plant['plant_id']; ?>"
+                                    href="plant-details.php?id=<?php echo (int) $plant['plant_id']; ?>&search=<?php echo urlencode($search); ?>"
                                     class="btn details-btn btn-sm"
                             >
                                 View Details
